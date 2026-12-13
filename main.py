@@ -1,6 +1,6 @@
 import os
 
-LINE = "In my defense, the 400-line config lets Hello World fail in staging, production, and three regions — exactly like a real service."
+LINE = "Sure, one print() would work — but then how would Hello World know which region to be down in?"
 
 
 def main():
